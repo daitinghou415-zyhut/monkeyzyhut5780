@@ -1,0 +1,4 @@
+/* New weeks only; existing design and earlier weeks are unchanged. */
+:is(#week-7,#week-8,#week-9,#week-10) figcaption { display: block; }
+:is(#week-7,#week-8,#week-9,#week-10) .welcome { overflow-wrap: anywhere; }
+:is(#week-7,#week-8,#week-9,#week-10) small { color: var(--silver); }
